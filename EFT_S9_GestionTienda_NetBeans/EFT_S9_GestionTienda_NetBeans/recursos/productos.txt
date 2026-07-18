@@ -1,0 +1,8 @@
+# Archivo de datos de prueba - productos.txt
+# Formato: codigo;nombre;precio;stock;categoria
+P001;Notebook Lenovo 15;450000;10;Tecnologia
+P002;Mouse Inalambrico;12000;50;Tecnologia
+P003;Silla de Oficina;89000;15;Hogar
+P004;Set de Ollas;65000;20;Hogar
+P005;Zapatillas Running;39000;30;Deportes
+P006;Mochila Urbana;25000;25;Accesorios

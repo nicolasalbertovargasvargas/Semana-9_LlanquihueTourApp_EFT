@@ -1,0 +1,7 @@
+# Archivo de datos de prueba - clientes.txt
+# Formato: nombre;rut;calle;numero;comuna;region;email;numeroTarjeta;tipoTarjeta;vencimiento
+Ana Martinez;12345678-5;Los Alerces;123;Puerto Montt;Los Lagos;ana.martinez@correo.cl;4111111111111234;Credito;08/27
+Pedro Sanchez;98765432-5;Camino Real;456;Puerto Varas;Los Lagos;pedro.sanchez@correo.cl;5500000000005678;Debito;11/26
+Carla Munoz;11111111-1;Av. Libertad;789;Osorno;Los Lagos;carla.munoz@correo.cl;4222222222229012;Credito;03/28
+Diego Torres;20123456-5;Pasaje Los Notros;12;Frutillar;Los Lagos;diego.torres@correo.cl;5333333333333456;Debito;06/27
+Valentina Rojas;15987654-3;Camino Volcan;321;Puerto Montt;Los Lagos;valentina.rojas@correo.cl;4444444444447890;Credito;09/29
