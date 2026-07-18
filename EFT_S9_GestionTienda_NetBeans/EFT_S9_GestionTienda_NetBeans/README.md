@@ -109,14 +109,7 @@ EFT_S9_GestionTienda/
 
 > **Importante:** el programa lee los archivos `recursos/clientes.txt` y `recursos/productos.txt` con una ruta relativa a la raíz del proyecto. NetBeans ejecuta el proyecto usando la carpeta raíz como directorio de trabajo por defecto, así que no necesitas configurar nada adicional.
 
-### En IntelliJ IDEA
 
-1. Clona el repositorio: `git clone <URL-del-repositorio>`
-2. Abre IntelliJ IDEA → **File → Open** → selecciona la carpeta `EFT_S9_GestionTienda`.
-3. Marca la carpeta `src` como **Sources Root** (clic derecho sobre `src` → *Mark Directory as* → *Sources Root*), si IntelliJ no lo hace automáticamente.
-4. Abre `app/Main.java` y ejecuta con el botón ▶ (Run).
-
-> **Importante:** el programa lee los archivos `recursos/clientes.txt` y `recursos/productos.txt` usando una ruta relativa. Asegúrate de que el **directorio de trabajo (working directory)** de la configuración de ejecución sea la raíz del proyecto (`EFT_S9_GestionTienda/`), que es el valor por defecto en IntelliJ al ejecutar desde `Main.java`.
 
 ### Desde línea de comandos
 
